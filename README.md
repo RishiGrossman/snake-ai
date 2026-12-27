@@ -4,9 +4,9 @@ A PyTorch agent plays Snake in Pygame. The challenge is knowing when to take a l
 
 ## Watch it play
 
-https://github.com/user-attachments/assets/ea77f34d-e0ae-4277-9661-d9bbecec7e77
+https://github.com/user-attachments/assets/d281217c-23bc-4758-b054-ec74f411555a
 
-The V2 agent scores **36 points in 24 seconds** on a 48 × 28 board. The recording ends while the snake is still playing. This run uses seed 42, a 30 ms movement interval and a separate score bar.
+The V2 agent scores **56 points in 42.9 seconds** on a 48 × 28 board. The recording shows the entire game. This run uses seed 42, a 30 ms movement interval and a separate score bar.
 
 ## Run the trained agent
 
