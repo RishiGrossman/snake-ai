@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+*.log
+snake_dqn.pt
+snake_dqn_v2.pt
+snake_dqn_v2_best_new.pt
