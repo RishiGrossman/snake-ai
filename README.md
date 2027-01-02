@@ -1,6 +1,6 @@
 # Snake AI
 
-A PyTorch agent plays Snake in Pygame. The challenge is knowing when to take a longer route to food so the snake still has room to turn.
+This a PyTorch that agent plays Snake in Pygame. It was one of my first AI projects back when I made it in 6th grade. The challenge with this Ai is that although you can use the Hamiltonian method to guarentee victory, it is not very efficent. So the Si needs to know when to take shortcuts and when not to knowing not to.
 
 ## Watch it play
 
