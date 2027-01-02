@@ -2,9 +2,9 @@
 
 I made this in 6th grade. It was one of my first AI projects. I used Pygame for the game and PyTorch to train the snake.
 
-You can beat Snake by following a Hamiltonian cycle, which is basically one big loop that goes through every square on the board. The problem is you might have to go all the way around the board to get an apple right next to you.
+Following a Hamiltonian cycle is a safe strategy, but it can take hundreds of moves to reach an apple just a few squares away. The challenge was deciding when the snake could take a shortcut without trapping itself.
 
-So when is it worth taking a shortcut? That was the tricky part. I spent a lot of time messing with the weights for getting closer to the apple and leaving enough room to turn around. I also learned a lot about speeding up the code that picks the snake’s next move.
+I experimented with how much weight to give food proximity and reachable space in the DQN’s action scores. I also worked on reducing the computational cost of evaluating each move.
 
 ## Watch it play
 
