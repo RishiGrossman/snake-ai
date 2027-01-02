@@ -1,6 +1,6 @@
 # Snake AI
 
-This a PyTorch that agent plays Snake in Pygame. It was one of my first AI projects back when I made it in 6th grade. The challenge with this Ai is that although you can use the Hamiltonian method to guarentee victory, it is not very efficent. So the Si needs to know when to take shortcuts and when not to knowing not to.
+This a PyTorch that agent plays Snake in Pygame. It was one of my first AI projects back when I made it in 6th grade. The challenge with this Ai is that although you can use the Hamiltonian method to guarantee victory, it is not very efficent. So the Si needs to know when to take shortcuts and when not to knowing not to. This project taught me a lot of things including but not limited to optimizing compute, tinkering with weights, and so much more.
 
 ## Watch it play
 
