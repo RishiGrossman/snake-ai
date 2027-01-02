@@ -1,10 +1,10 @@
 # Snake AI
 
-I built this Snake AI in sixth grade. It was one of my first AI projects, and I used PyTorch to train an agent to play Snake in Pygame.
+I made this in 6th grade. It was one of my first AI projects. I used Pygame for the game and PyTorch to train the snake.
 
-The hardest part was figuring out when to take a shortcut. Following a Hamiltonian cycle means visiting every square on the board in a fixed order. That can keep the snake safe, but it can also send it on a long trip to reach food just a few squares away. My agent weighs the shorter route against the risk of trapping itself.
+You can beat Snake by following a Hamiltonian cycle, which is basically one big loop that goes through every square on the board. The problem is you might have to go all the way around the board to get an apple right next to you.
 
-I learned how to make the agent’s decisions more computationally efficient and how to tune the weights it gives to reaching food and keeping space open.
+So when is it worth taking a shortcut? That was the tricky part. I spent a lot of time messing with the weights for getting closer to the apple and leaving enough room to turn around. I also learned a lot about speeding up the code that picks the snake’s next move.
 
 ## Watch it play
 
